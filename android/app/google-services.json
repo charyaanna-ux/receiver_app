@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "276193121858",
+    "project_id": "location-tracker-b7a34",
+    "storage_bucket": "location-tracker-b7a34.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:276193121858:android:b07e7baf658a3042fc3fdb",
+        "android_client_info": {
+          "package_name": "com.example.receiver_example"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOIUqtADQrDbWIWdg83j5BiemycitFGlg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:276193121858:android:84ae0eb24cbda0d1fc3fdb",
+        "android_client_info": {
+          "package_name": "com.example.track_location_example"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOIUqtADQrDbWIWdg83j5BiemycitFGlg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
